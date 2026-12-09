@@ -1,0 +1,12 @@
+[
+  {
+    "line": 1,
+    "kind": "decision",
+    "source_text": "Decision: keep the current warehouse layout."
+  },
+  {
+    "line": 3,
+    "kind": "action",
+    "source_text": "Action: Lee will book the safety review."
+  }
+]

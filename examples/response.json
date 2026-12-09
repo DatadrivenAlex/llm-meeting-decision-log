@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "line": 1,
+      "kind": "decision"
+    },
+    {
+      "line": 3,
+      "kind": "action"
+    }
+  ]
+}
